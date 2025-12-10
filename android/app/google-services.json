@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734845101816",
+    "project_id": "npapp-6e29a",
+    "storage_bucket": "npapp-6e29a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734845101816:android:13e32c5d07bf50b9d3fd0d",
+        "android_client_info": {
+          "package_name": "com.example.npapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO1EHQOMerqZ4njqJaZlpbnh-VidTG5_s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
