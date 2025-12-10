@@ -29,8 +29,6 @@ class PdfQuran extends StatelessWidget {
                   context,
                   MaterialPageRoute(builder: (_) => AuthScreen()),
                 );
-
-                // Navigator.of(context).pushReplacementNamed("/login");
               } else {
                 ScaffoldMessenger.of(context).showSnackBar(
                   SnackBar(content: Text(res["message"] ?? "Logout failed")),
